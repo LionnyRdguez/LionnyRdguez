@@ -88,7 +88,6 @@ This section showcases my personal projects and featured collaborations.
         media files based on YouTube playlist order.
       </p>
     </td>
-
     <td width="50%" align="center">
       <a href="https://github.com/LionnyRdguez/MarkdownTreeTools">
         <img src="./assets/MarkdownTreeTools-Social-Preview-1280x640.jpg"
