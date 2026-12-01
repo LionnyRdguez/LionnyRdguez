@@ -123,7 +123,7 @@ src="https://github-stats-extended.vercel.app/api?username=LionnyRdguez&custom_t
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/">
+  <a href="https://leetcode.com/u/LionnyRdguez/">
     <img
       src="https://leetcard.jacoblin.cool/LionnyRdguez?theme=dark"
       alt="LeetCode Stats"
