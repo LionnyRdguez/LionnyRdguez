@@ -1,7 +1,7 @@
 # Hi! I'm Lionny 👋
 
 <p align="center">
-  <img src="./assets/IMG_20231013_111014_004.webp" alt="Lionny" width="160" />
+  <img src="./assets/Profile.jpg" alt="Lionny" width="160" />
 </p>
 
 <h3 align="center">⚙️ Automation Engineering Student | 💻 Software Developer in Training</h3>
