@@ -21,7 +21,7 @@
 
 I'm an **Automation Engineering student** and an enthusiast of computers, science, technology in general, and especially software development.
 
-I've focused my path on **Backend development** and specialized in the **.NET ecosystem**. I work well in collaborative teams and stay highly focused when working on a task.
+I've focused my path on **Backend development** and specialized in the **.NET ecosystem**. I work well in collaborative teams and stay highly focused when working on a project.
 
 *This GitHub profile is my portfolio, where I'll showcase my personal projects and featured collaborations.*
 
