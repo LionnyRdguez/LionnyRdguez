@@ -91,7 +91,7 @@ This section showcases my personal projects and featured collaborations.
 
     <td width="50%" align="center">
       <a href="https://github.com/LionnyRdguez/MarkdownTreeTools">
-        <img src="./assets/Markdown Tree Tools-Social-Preview-1280x640.jpg"
+        <img src="./assets/MarkdownTreeTools-Social-Preview-1280x640.jpg"
              alt="MarkdownTreeTools"
              width="100%">
         <h3>MarkdownTreeTools</h3>
