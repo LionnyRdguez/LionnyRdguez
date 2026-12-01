@@ -104,6 +104,10 @@ This section showcases my personal projects and featured collaborations.
 
 ---
 
+[![LionnyRdguez GitHub stats](https://github-stats-extended.vercel.app/api?username=LionnyRdguez)](https://github.com/stats-organization/github-stats-extended)
+
+---
+
 ## 🌐 Let's Connect
 
 Feel free to reach out if you're interested in collaborating on a project, have a software development opportunity, or simply want to talk about code and engineering.
