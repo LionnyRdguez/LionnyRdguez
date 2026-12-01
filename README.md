@@ -74,6 +74,36 @@ This section showcases my personal projects and featured collaborations.
 
 <!-- Add links to your personal projects and featured collaborations here. -->
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/LionnyRdguez/PlaylistOrganizer">
+        <img src="./assets/projects/playlist-organizer.png"
+             alt="PlaylistOrganizer"
+             width="100%">
+        <h3>PlaylistOrganizer</h3>
+      </a>
+      <p>
+        A cross-platform application for organizing downloaded
+        media files based on YouTube playlist order.
+      </p>
+    </td>
+
+    <td width="50%" align="center">
+      <a href="https://github.com/LionnyRdguez/MarkdownTreeTools">
+        <img src="./assets/projects/markdown-tree-tools.png"
+             alt="MarkdownTreeTools"
+             width="100%">
+        <h3>MarkdownTreeTools</h3>
+      </a>
+      <p>
+        A collection of tools and utilities for improving
+        and automating Markdown workflows.
+      </p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 🌐 Let's Connect
