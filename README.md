@@ -107,7 +107,7 @@ This section showcases my personal projects and featured collaborations.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Stats
 
 <p align="center">
   <img
@@ -123,6 +123,15 @@ src="https://github-stats-extended.vercel.app/api?username=LionnyRdguez&custom_t
   />
 </p>
 
+<p align="center">
+  <a href="https://leetcode.com/">
+    <img
+      src="https://leetcard.jacoblin.cool/LionnyRdguez?theme=dark"
+      alt="LeetCode Stats"
+      width="100%"
+    />
+  </a>
+</p>
 
 ---
 
