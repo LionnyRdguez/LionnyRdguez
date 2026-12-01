@@ -78,7 +78,7 @@ This section showcases my personal projects and featured collaborations.
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/LionnyRdguez/PlaylistOrganizer">
-        <img src="./assets/projects/playlist-organizer.png"
+        <img src="./assets/playlist-organizer.png"
              alt="PlaylistOrganizer"
              width="100%">
         <h3>PlaylistOrganizer</h3>
