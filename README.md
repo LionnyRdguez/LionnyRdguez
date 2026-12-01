@@ -4,7 +4,7 @@
   <img src="./assets/IMG_20231013_111014_004.webp" alt="Lionny" width="160" />
 </p>
 
-<h3 align="center">⚙️ Automation Engineering Student | 💻 Backend Developer in Training</h3>
+<h3 align="center">⚙️ Automation Engineering Student | 💻 Software Developer in Training</h3>
 
 <p align="center">
   🌐 <strong>Open to Remote Job Opportunities</strong>
