@@ -27,7 +27,8 @@ I've focused my path on **Backend development** and specialized in the **.NET ec
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack 
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" height="35" align="center" />
 
 ### **Languages and Technologies**
 
@@ -58,6 +59,8 @@ I've focused my path on **Backend development** and specialized in the **.NET ec
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-ED6B21?style=for-the-badge&logo=mathworks&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 ---
 
@@ -104,7 +107,22 @@ This section showcases my personal projects and featured collaborations.
 
 ---
 
-[![LionnyRdguez GitHub stats](https://github-stats-extended.vercel.app/api?username=LionnyRdguez)](https://github.com/stats-organization/github-stats-extended)
+## 📊 GitHub Stats
+
+<p align="center">
+  <img
+src="https://github-stats-extended.vercel.app/api?username=LionnyRdguez&custom_title=LionnyRdguez%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=chartreuse-dark&locale=en&card_width=800&line_height=32"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=LionnyRdguez&langs_count=8&theme=chartreuse-dark&locale=en&card_width=800"
+    alt="Most Used Languages"
+    width="100%"
+  />
+</p>
+
 
 ---
 
