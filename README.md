@@ -74,9 +74,6 @@ I've focused my path on **Backend development** and specialized in the **.NET ec
 ---
 
 ## 💻 Personal Projects & Collaborations
-
-This section showcases my personal projects and featured collaborations.
-
 <!-- Add links to your personal projects and featured collaborations here. -->
 <table>
   <tr>
