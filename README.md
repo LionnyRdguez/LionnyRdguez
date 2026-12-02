@@ -53,15 +53,8 @@ I've focused my path on **Backend development** and specialized in the **.NET ec
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 <a href="https://github.com/LionnyRdguez/MarkdownTreeTools">
-  <img src="Icon_MarkdownTreeTools.png"
-       alt="MarkdownTreeTools"
-       height="20"
-       align="center" />
-  <img src="https://img.shields.io/badge/MarkdownTreeTools-Personal%20Project-6C5CE7?style=flat-square"
-       alt="MarkdownTreeTools Personal Project"
-       align="center" />
+  <img src="https://img.shields.io/badge/MarkdownTreeTools-181717?style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAwFBMVEX9%2Ff0AAAAACCsADDB6h5hFV3ACFjiGkqKYo7XO09sAAD8AAFU9UWtUZHvm6fANJUUlOlc3S2dndoqwt8RcbILIzdYAABcBEzWusrykrLgmO1u8ws0bNFMdM1EsQV2Ai5wFH0EUK0sAPz8AVVWkrsPY3OMAAH8dM1Xb4OgHH0JfcIdgb4OEj6Ceq8EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABo053PAAAAQHRSTlP%2BAPys%2F%2F%2F8%2F%2F7%2BBAP%2F%2Fv7%2F%2Fv7%2F%2F%2F%2F%2F%2F6j%2F%2Fzj%2FSv%2F%2B%2F%2FRvBAP%2F%2FQI7%2F6D%2F%2F%2F%2F%2FAAAAAAAAAAAAAAAAAAAAAAAA7M6CCAAAAY5JREFUeNp104uW2iAQBuBhhAFsuASSbLLxthfb3W37%2Fq%2FXQZua2Ph7jsH4OUQYQAjxQrgMnXZiK66BN7EjJZepiX5MArbiKcJdkvvCZ%2FF6Bd%2FERt2Dnw7UJAqo%2Fq8AfhKrFRh8sLg8xypouAKAo2fxfR0MpI02JhSxCuBXLKnDp9iuAwDPgfrpMbiQCVRglORb1qXccJw2LjWuOU%2BgBoeoASLSsWxFd3BdudpqM4EGiWzCE41ZYsyt7fco82wKh4H4FchCj4fyBBEzQL2ZQNNJh2QKMBivoAe4TZFQAmnP88Awq3ADrktg4YzYgun2BYRuuIEKbG%2FL3cy%2F8v1YhmPv52D8bUreM7%2Fl97%2FDcQY%2BWlvSlst1yPH%2FwPpSAyyAuetbaZbgOO%2F67qjwsvYzUFE4BVLGyCE0g0%2B8smoBFG8GoW7bbLV3vC0B1fxvguKtaHpuMz2Y8xHksgKDhIR7Feua%2ByxKt%2BePaTGFl86pKZVSzpUOUgXw0Ts8WodY%2BuFyePVqFO3EG5Tjjw%2Fywl%2F%2BAY61G5Zfn1KHAAAAAElFTkSuQmCC" alt="MarkdownTreeTools" />
 </a>
-
 
 ### **Additional Knowledge**
 
