@@ -122,6 +122,7 @@ src="https://github-stats-extended.vercel.app/api?username=LionnyRdguez&custom_t
   />
 </p>
 
+<!--
 <p align="center">
   <a href="https://leetcode.com/u/LionnyRdguez/">
     <img
@@ -131,7 +132,7 @@ src="https://github-stats-extended.vercel.app/api?username=LionnyRdguez&custom_t
     />
   </a>
 </p>
-
+-->
 ---
 
 ## 🌐 Let's Connect
