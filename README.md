@@ -32,12 +32,10 @@ I've focused my path on **Backend development** and specialized in the **.NET ec
 ### **Languages and Technologies**
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Zsh](https://img.shields.io/badge/Zsh-000000?style=for-the-badge&logo=zsh&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
 ### **Environment and Tools**
@@ -45,7 +43,6 @@ I've focused my path on **Backend development** and specialized in the **.NET ec
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Windows and WSL2 Ubuntu](https://img.shields.io/badge/Windows%20%2B%20WSL2%20Ubuntu-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Git Bash](https://img.shields.io/badge/Git_Bash-F05032?style=flat-square&logo=git&logoColor=white)
 ![PowerShell Terminal](https://img.shields.io/badge/PowerShell_Terminal-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Zsh Terminal](https://img.shields.io/badge/Zsh_Terminal-000000?style=flat-square&logo=zsh&logoColor=white)
 ![Neovim with LazyVim](https://img.shields.io/badge/Neovim%20%2B%20LazyVim-57A143?style=flat-square&logo=neovim&logoColor=white)
